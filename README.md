@@ -59,10 +59,10 @@ My focus is not just learning technologies.
 * [x] Build real-world projects
 * [x] Work with modern web technologies
 * [x] Explore AI-powered applications
-* [ ] Become stronger in Data Structures & Algorithms
-* [ ] Build production-ready full-stack applications
-* [ ] Deepen my knowledge of AI & Agentic AI
-* [ ] Contribute to open-source projects
+* [x] Become stronger in Data Structures & Algorithms
+* [x] Build production-ready full-stack applications
+* [x] Deepen my knowledge of AI & Agentic AI
+* [x] Contribute to open-source projects
 * [ ] Secure a Software Engineering opportunity
 
 ---
