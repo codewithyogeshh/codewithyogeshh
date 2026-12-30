@@ -63,7 +63,7 @@ My focus is not just learning technologies.
 * [x] Build production-ready full-stack applications
 * [x] Deepen my knowledge of AI & Agentic AI
 * [x] Contribute to open-source projects
-* [ ] Secure a Software Engineering opportunity
+* [x] Secure a Software Engineering opportunity
 
 ---
 
